@@ -15,4 +15,4 @@ site, no backend.
 - Import the font from `src/assets/helvetiker_bold.typeface.json`; `three` no
   longer ships it.
 
-Read `.skills/update-dependencies/SKILL.md` before updating dependencies.
+Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
